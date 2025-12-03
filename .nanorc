@@ -1,0 +1,5 @@
+set autoindent
+set boldtest
+set mouse
+set tabsize 4
+set keycolor blue,red
